@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
+import { isAvailable } from '../data/freelance';
 
 interface Props {
   title?: string;
@@ -14,8 +15,10 @@ const path = Astro.url.pathname;
 const nav = [
   { href: '/', label: 'CV' },
   { href: '/blog/', label: 'Blog' },
+  ...(isAvailable ? [{ href: '/#work-with-me', label: 'Work with me' }] : []),
 ];
-const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+const isActive = (href: string) =>
+  href.startsWith('/#') ? false : href === '/' ? path === '/' : path.startsWith(href);
 ---
 
 <!doctype html>

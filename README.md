@@ -20,6 +20,7 @@ npm run preview  # serves dist/ to check the build
 | --- | --- |
 | CV content (jobs, education, skills, …) | `src/data/cv.ts` |
 | CV page layout and print styles | `src/pages/index.astro`, `src/components/CvEntry.astro` |
+| "Work with me" section and availability date | `src/data/freelance.ts`, `src/components/WorkWithMe.astro` |
 | Blog posts | `src/content/blog/*.md` |
 | Site-wide layout, header, footer | `src/layouts/Base.astro` |
 | Colours and shared styles | `src/styles/global.css` |
@@ -30,6 +31,12 @@ npm run preview  # serves dist/ to check the build
 Edit `src/data/cv.ts` and push. To get a PDF, open the CV page and click **Save as PDF**
 (or use the browser's print dialog and choose "Save as PDF"). The print styles produce a
 clean A4 layout without the site navigation.
+
+## Freelance availability
+
+The "Work with me" section at the top of the homepage reads `availableFrom` in
+`src/data/freelance.ts`. Change the date there to update the badge, or set it to `''` to hide
+the section and its nav link. The section never appears in the printed CV.
 
 ## Writing a blog post
 

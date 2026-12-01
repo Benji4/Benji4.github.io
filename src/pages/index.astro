@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import CvEntry from '../components/CvEntry.astro';
+import WorkWithMe from '../components/WorkWithMe.astro';
 import {
   profile,
   certifications,
@@ -37,6 +38,8 @@ const display = (href: string) => href.replace(/^https?:\/\/(www\.)?/, '').repla
       </div>
       <button class="print-btn no-print" type="button" onclick="window.print()">Save as PDF</button>
     </header>
+
+    <WorkWithMe />
 
     <section>
       <h2>Profile</h2>

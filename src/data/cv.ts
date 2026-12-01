@@ -28,7 +28,7 @@ export const profile = {
     { label: 'Stack Overflow', href: 'https://stackoverflow.com/users/3692004/benji' },
   ] satisfies Link[],
   summary: [
-    'Data architect and engineer with 5+ years of experience designing data platforms for large financial-services clients in Switzerland and Germany. Specialised in Palantir Foundry, on which I shaped governance for a 7,500-user platform, built an enterprise master-data hub for ESG data, and laid the technical foundation for production GenAI use cases in insurance.',
+    'Data architect and engineer with 5+ years of experience designing data platforms for large financial-services clients in Switzerland and Germany. Specialised in Palantir Foundry, on which I shaped governance for a 10k+ user platform, built an enterprise master-data hub for ESG data, and laid the technical foundation for production GenAI use cases in insurance.',
     'MSc in AI (Distinction, Edinburgh) and double BSc from TU Munich (Informatics, Business Administration), linking architectural decisions to both technical constraints and business value.',
   ],
 };
@@ -71,7 +71,7 @@ export const experience: Entry[] = [
       {
         label: 'Large Swiss reinsurer',
         items: [
-          'Advised the platform team on best practices in release management, data sharing, data quality, metadata management, data ownership, and governance on their platform of 7,500 active users.',
+          'Advised the platform team on best practices in release management, data sharing, data quality, metadata management, data ownership, and governance on their platform of 10k+ active users.',
           'Took 3 underwriting solutions built with Foundry AIP and Workshop from proof of concept to production in a highly agile environment, reaching up to 300 active users; restructured the production data model around user needs.',
           'Simplified the pipeline and Ontology data model behind a dashboard with 150 users for analyzing and managing the growth strategy of large accounts in the Credit & Surety business.',
           'Added new features to a central governance tool with over 400 regular users, giving application owners and platform administrators control over end-to-end data flow, health status, access rights, and support requests drawing on multiple data sources.',
